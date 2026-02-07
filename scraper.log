@@ -1,0 +1,505 @@
+2026-02-07 09:08:39,374 - INFO - Opening collection page: https://example.myshopify.com/collections/all
+2026-02-07 09:08:51,506 - INFO - Found 1 product URLs
+2026-02-07 09:08:51,506 - INFO - Scraping product 1/1: https://example.myshopify.com/products/shopify-t-shirt
+2026-02-07 09:08:55,279 - WARNING - Could not extract price from https://example.myshopify.com/products/shopify-t-shirt
+2026-02-07 09:08:55,280 - WARNING - Could not extract image from https://example.myshopify.com/products/shopify-t-shirt
+2026-02-07 09:08:55,288 - INFO - Scraping completed. Total products: 1
+2026-02-07 09:08:55,404 - INFO - Saved CSV: shopify_products.csv
+2026-02-07 09:08:55,404 - INFO - Saved JSON: shopify_products.json
+2026-02-07 09:14:18,337 - INFO - Opening collection page: https://www.allbirds.com/collections/all
+2026-02-07 09:14:28,495 - INFO - Found 43 product URLs
+2026-02-07 09:14:28,495 - INFO - Scraping product 1/43: https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey?_pos=12&_fid=2213e5f0c&_ss=c&a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=tree+runner+nz&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:36,231 - WARNING - Could not extract price from https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey?_pos=12&_fid=2213e5f0c&_ss=c&a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=tree+runner+nz&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:36,231 - WARNING - Could not extract image from https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey?_pos=12&_fid=2213e5f0c&_ss=c&a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=tree+runner+nz&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:36,250 - INFO - Scraping product 2/43: https://www.allbirds.com/products/mens-tree-runners-navy-night-navy?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=the+original+tree+runner&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:42,322 - WARNING - Could not extract price from https://www.allbirds.com/products/mens-tree-runners-navy-night-navy?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=the+original+tree+runner&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:42,322 - WARNING - Could not extract image from https://www.allbirds.com/products/mens-tree-runners-navy-night-navy?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=the+original+tree+runner&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:42,340 - INFO - Scraping product 3/43: https://www.allbirds.com/products/mens-varsity?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=varsity&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:47,784 - WARNING - Could not extract price from https://www.allbirds.com/products/mens-varsity?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=varsity&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:47,784 - WARNING - Could not extract image from https://www.allbirds.com/products/mens-varsity?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=varsity&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:47,800 - INFO - Scraping product 4/43: https://www.allbirds.com/products/mens-dasher-nz-light-burnt-olive?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=dasher+nz&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:53,237 - WARNING - Could not extract price from https://www.allbirds.com/products/mens-dasher-nz-light-burnt-olive?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=dasher+nz&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:53,237 - WARNING - Could not extract image from https://www.allbirds.com/products/mens-dasher-nz-light-burnt-olive?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=dasher+nz&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:53,255 - INFO - Scraping product 5/43: https://www.allbirds.com/products/mens-wool-cruiser-dark-camel?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=wool+cruiser&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:59,561 - WARNING - Could not extract price from https://www.allbirds.com/products/mens-wool-cruiser-dark-camel?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=wool+cruiser&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:59,562 - WARNING - Could not extract image from https://www.allbirds.com/products/mens-wool-cruiser-dark-camel?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=wool+cruiser&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:14:59,580 - INFO - Scraping product 6/43: https://www.allbirds.com/products/anytime-no-show-heel-grip?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=no+show&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:05,173 - WARNING - Could not extract price from https://www.allbirds.com/products/anytime-no-show-heel-grip?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=no+show&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:05,173 - WARNING - Could not extract image from https://www.allbirds.com/products/anytime-no-show-heel-grip?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=no+show&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:05,188 - INFO - Scraping product 7/43: https://www.allbirds.com/products/anytime-ankle-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=ankle&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:11,135 - WARNING - Could not extract price from https://www.allbirds.com/products/anytime-ankle-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=ankle&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:11,135 - WARNING - Could not extract image from https://www.allbirds.com/products/anytime-ankle-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=ankle&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:11,152 - INFO - Scraping product 8/43: https://www.allbirds.com/products/anytime-crew-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=crew&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:17,946 - WARNING - Could not extract price from https://www.allbirds.com/products/anytime-crew-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=crew&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:17,947 - WARNING - Could not extract image from https://www.allbirds.com/products/anytime-crew-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=crew&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:17,962 - INFO - Scraping product 9/43: https://www.allbirds.com/products/allbirds-laces?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=laces&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:23,710 - WARNING - Could not extract price from https://www.allbirds.com/products/allbirds-laces?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=laces&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:23,710 - WARNING - Could not extract image from https://www.allbirds.com/products/allbirds-laces?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=laces&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:23,724 - INFO - Scraping product 10/43: https://www.allbirds.com/products/womens-tree-runner-nz-natural-black-blizzard?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=tree+runner+nz&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:29,771 - WARNING - Could not extract price from https://www.allbirds.com/products/womens-tree-runner-nz-natural-black-blizzard?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=tree+runner+nz&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:29,771 - WARNING - Could not extract image from https://www.allbirds.com/products/womens-tree-runner-nz-natural-black-blizzard?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=tree+runner+nz&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:29,789 - INFO - Scraping product 11/43: https://www.allbirds.com/products/womens-tree-runners?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=the+original+tree+runner&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:37,385 - WARNING - Could not extract price from https://www.allbirds.com/products/womens-tree-runners?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=the+original+tree+runner&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:37,385 - WARNING - Could not extract image from https://www.allbirds.com/products/womens-tree-runners?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=the+original+tree+runner&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:37,403 - INFO - Scraping product 12/43: https://www.allbirds.com/products/womens-tree-gliders?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=tree+glider&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:45,893 - WARNING - Could not extract price from https://www.allbirds.com/products/womens-tree-gliders?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=tree+glider&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:45,893 - WARNING - Could not extract image from https://www.allbirds.com/products/womens-tree-gliders?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=tree+glider&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:45,911 - INFO - Scraping product 13/43: https://www.allbirds.com/products/womens-tree-breezers-jet-black?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=tree+breezer&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:55,530 - WARNING - Could not extract price from https://www.allbirds.com/products/womens-tree-breezers-jet-black?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=tree+breezer&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:55,530 - WARNING - Could not extract image from https://www.allbirds.com/products/womens-tree-breezers-jet-black?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=tree+breezer&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:15:55,546 - INFO - Scraping product 14/43: https://www.allbirds.com/products/womens-dasher-nz?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=dasher+nz&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:00,891 - WARNING - Could not extract price from https://www.allbirds.com/products/womens-dasher-nz?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=dasher+nz&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:00,892 - WARNING - Could not extract image from https://www.allbirds.com/products/womens-dasher-nz?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=dasher+nz&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:00,908 - INFO - Scraping product 15/43: https://www.allbirds.com/products/womens-varsity-mushroom?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=varsity&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:06,987 - WARNING - Could not extract price from https://www.allbirds.com/products/womens-varsity-mushroom?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=varsity&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:06,988 - WARNING - Could not extract image from https://www.allbirds.com/products/womens-varsity-mushroom?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=varsity&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:07,004 - INFO - Scraping product 16/43: https://www.allbirds.com/products/anytime-no-show-heel-grip?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=no+show&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:11,726 - WARNING - Could not extract price from https://www.allbirds.com/products/anytime-no-show-heel-grip?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=no+show&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:11,726 - WARNING - Could not extract image from https://www.allbirds.com/products/anytime-no-show-heel-grip?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=no+show&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:11,742 - INFO - Scraping product 17/43: https://www.allbirds.com/products/anytime-ankle-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=ankle+sock&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:17,824 - WARNING - Could not extract price from https://www.allbirds.com/products/anytime-ankle-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=ankle+sock&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:17,825 - WARNING - Could not extract image from https://www.allbirds.com/products/anytime-ankle-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=ankle+sock&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:17,845 - INFO - Scraping product 18/43: https://www.allbirds.com/products/anytime-crew-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=crew+sock&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:23,574 - WARNING - Could not extract price from https://www.allbirds.com/products/anytime-crew-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=crew+sock&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:23,574 - WARNING - Could not extract image from https://www.allbirds.com/products/anytime-crew-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=crew+sock&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:23,591 - INFO - Scraping product 19/43: https://www.allbirds.com/products/allbirds-laces?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=laces&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:28,208 - WARNING - Could not extract price from https://www.allbirds.com/products/allbirds-laces?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=laces&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:28,208 - WARNING - Could not extract image from https://www.allbirds.com/products/allbirds-laces?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks-apparel&a_ajs_prop_navigation_level_3=laces&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:28,223 - INFO - Scraping product 20/43: https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey?_pos=12&_fid=2213e5f0c&_ss=c&a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=customer+favorites&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:34,258 - WARNING - Could not extract price from https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey?_pos=12&_fid=2213e5f0c&_ss=c&a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=customer+favorites&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:34,259 - WARNING - Could not extract image from https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey?_pos=12&_fid=2213e5f0c&_ss=c&a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=customer+favorites&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:34,278 - INFO - Scraping product 21/43: https://www.allbirds.com/products/mens-tree-runners-navy-night-navy?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=customer+favorites&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,248 - WARNING - Could not extract price from https://www.allbirds.com/products/mens-tree-runners-navy-night-navy?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=customer+favorites&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,248 - WARNING - Could not extract image from https://www.allbirds.com/products/mens-tree-runners-navy-night-navy?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=customer+favorites&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,252 - INFO - Scraping product 22/43: https://www.allbirds.com/products/mens-varsity?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=customer+favorites&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,255 - ERROR - Error scraping https://www.allbirds.com/products/mens-varsity?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=customer+favorites&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,255 - INFO - Scraping product 23/43: https://www.allbirds.com/products/mens-dasher-nz-light-burnt-olive?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=customer+favorites&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,258 - ERROR - Error scraping https://www.allbirds.com/products/mens-dasher-nz-light-burnt-olive?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=customer+favorites&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,258 - INFO - Scraping product 24/43: https://www.allbirds.com/products/mens-wool-cruiser-dark-camel?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=customer+favorites&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,263 - ERROR - Error scraping https://www.allbirds.com/products/mens-wool-cruiser-dark-camel?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=customer+favorites&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,263 - INFO - Scraping product 25/43: https://www.allbirds.com/products/anytime-no-show-heel-grip?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=socks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,266 - ERROR - Error scraping https://www.allbirds.com/products/anytime-no-show-heel-grip?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=socks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,266 - INFO - Scraping product 26/43: https://www.allbirds.com/products/anytime-ankle-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=socks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,270 - ERROR - Error scraping https://www.allbirds.com/products/anytime-ankle-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=socks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,270 - INFO - Scraping product 27/43: https://www.allbirds.com/products/anytime-crew-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=socks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,274 - ERROR - Error scraping https://www.allbirds.com/products/anytime-crew-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=socks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,274 - INFO - Scraping product 28/43: https://www.allbirds.com/products/allbirds-laces?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=accessories&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,277 - ERROR - Error scraping https://www.allbirds.com/products/allbirds-laces?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=men&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=accessories&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,277 - INFO - Scraping product 29/43: https://www.allbirds.com/products/womens-tree-runner-nz-natural-black-blizzard?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=popular+picks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,280 - ERROR - Error scraping https://www.allbirds.com/products/womens-tree-runner-nz-natural-black-blizzard?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=popular+picks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,280 - INFO - Scraping product 30/43: https://www.allbirds.com/products/womens-tree-runners?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=popular+picks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,283 - ERROR - Error scraping https://www.allbirds.com/products/womens-tree-runners?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=popular+picks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,283 - INFO - Scraping product 31/43: https://www.allbirds.com/products/womens-tree-gliders?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=popular+picks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,286 - ERROR - Error scraping https://www.allbirds.com/products/womens-tree-gliders?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=popular+picks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,286 - INFO - Scraping product 32/43: https://www.allbirds.com/products/womens-tree-breezers-jet-black?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=popular+picks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,289 - ERROR - Error scraping https://www.allbirds.com/products/womens-tree-breezers-jet-black?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=popular+picks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,289 - INFO - Scraping product 33/43: https://www.allbirds.com/products/womens-dasher-nz?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=popular+picks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,293 - ERROR - Error scraping https://www.allbirds.com/products/womens-dasher-nz?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=popular+picks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,293 - INFO - Scraping product 34/43: https://www.allbirds.com/products/womens-varsity-mushroom?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=popular+picks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,296 - ERROR - Error scraping https://www.allbirds.com/products/womens-varsity-mushroom?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=shoes&a_ajs_prop_navigation_level_3=popular+picks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,296 - INFO - Scraping product 35/43: https://www.allbirds.com/products/anytime-no-show-heel-grip?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=socks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,299 - ERROR - Error scraping https://www.allbirds.com/products/anytime-no-show-heel-grip?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=socks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,299 - INFO - Scraping product 36/43: https://www.allbirds.com/products/anytime-ankle-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=socks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,302 - ERROR - Error scraping https://www.allbirds.com/products/anytime-ankle-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=socks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,302 - INFO - Scraping product 37/43: https://www.allbirds.com/products/anytime-crew-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=socks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,305 - ERROR - Error scraping https://www.allbirds.com/products/anytime-crew-sock?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=socks&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,305 - INFO - Scraping product 38/43: https://www.allbirds.com/products/allbirds-laces?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=accessories&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3
+2026-02-07 09:16:40,308 - ERROR - Error scraping https://www.allbirds.com/products/allbirds-laces?a_ajs_event=Navigation+Clicked&a_ajs_prop_navigation_level_1=women&a_ajs_prop_navigation_level_2=socks+%26+apparel&a_ajs_prop_navigation_level_3=accessories&a_ajs_prop_navigation_source=www.allbirds.com%2Fcollections%2Fall&a_ajs_prop_navigation_type=level_3: Target page, context or browser has been closed
+2026-02-07 09:16:40,309 - INFO - Scraping product 39/43: https://www.allbirds.com/products/anytime-no-show-sock
+2026-02-07 09:16:40,312 - ERROR - Error scraping https://www.allbirds.com/products/anytime-no-show-sock: Target page, context or browser has been closed
+2026-02-07 09:16:40,312 - INFO - Scraping product 40/43: https://www.allbirds.com/products/anytime-ankle-sock-blizzard
+2026-02-07 09:16:40,315 - ERROR - Error scraping https://www.allbirds.com/products/anytime-ankle-sock-blizzard: Target page, context or browser has been closed
+2026-02-07 09:16:40,315 - INFO - Scraping product 41/43: https://www.allbirds.com/products/anytime-crew-sock-natural-black
+2026-02-07 09:16:40,318 - ERROR - Error scraping https://www.allbirds.com/products/anytime-crew-sock-natural-black: Target page, context or browser has been closed
+2026-02-07 09:16:40,318 - INFO - Scraping product 42/43: https://www.allbirds.com/products/anytime-no-show-heel-grip
+2026-02-07 09:16:40,321 - ERROR - Error scraping https://www.allbirds.com/products/anytime-no-show-heel-grip: Target page, context or browser has been closed
+2026-02-07 09:16:40,321 - INFO - Scraping product 43/43: https://www.onetrust.com/products/cookie-consent/
+2026-02-07 09:16:40,324 - ERROR - Error scraping https://www.onetrust.com/products/cookie-consent/: Target page, context or browser has been closed
+2026-02-07 09:16:40,325 - INFO - Scraping completed. Total products: 21
+2026-02-07 09:16:40,468 - INFO - Saved CSV: shopify_products.csv
+2026-02-07 09:16:40,469 - INFO - Saved JSON: shopify_products.json
+2026-02-07 09:20:28,854 - INFO - Opening collection page: https://www.hydroflask.com/collections/all
+2026-02-07 09:20:34,542 - INFO - Found 0 product URLs
+2026-02-07 09:20:34,542 - INFO - Scraping completed. Total products: 0
+2026-02-07 09:20:34,691 - WARNING - No products to save
+2026-02-07 09:35:04,036 - INFO - Opening collection page: https://www.hydroflask.com/collections/all
+2026-02-07 09:35:14,815 - INFO - Found 0 product URLs
+2026-02-07 09:35:14,816 - INFO - Scraping completed. Total products: 0
+2026-02-07 09:35:14,956 - WARNING - No products to save
+2026-02-07 09:42:56,563 - INFO - Opening collection page: https://www.tentree.com/collections/all
+2026-02-07 09:43:02,966 - INFO - Found 20 product URLs
+2026-02-07 09:43:02,966 - INFO - Scraping product 1/20: https://www.tentree.com/products/e-gift-code
+2026-02-07 09:43:18,046 - WARNING - Could not extract title from https://www.tentree.com/products/e-gift-code
+2026-02-07 09:43:21,047 - WARNING - Could not extract price from https://www.tentree.com/products/e-gift-code
+2026-02-07 09:43:21,047 - WARNING - Could not extract image from https://www.tentree.com/products/e-gift-code
+2026-02-07 09:43:21,063 - INFO - Scraping product 2/20: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 09:43:35,412 - WARNING - Could not extract title from https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 09:43:38,414 - WARNING - Could not extract price from https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 09:43:38,414 - WARNING - Could not extract image from https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 09:43:38,427 - INFO - Scraping product 3/20: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 09:43:52,830 - WARNING - Could not extract title from https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 09:43:55,833 - WARNING - Could not extract price from https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 09:43:55,833 - WARNING - Could not extract image from https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 09:43:55,846 - INFO - Scraping product 4/20: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 09:44:11,006 - WARNING - Could not extract title from https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 09:44:14,009 - WARNING - Could not extract price from https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 09:44:14,009 - WARNING - Could not extract image from https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 09:44:14,016 - INFO - Scraping product 5/20: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 09:44:29,023 - WARNING - Could not extract title from https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 09:44:32,025 - WARNING - Could not extract price from https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 09:44:32,025 - WARNING - Could not extract image from https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 09:44:32,031 - INFO - Scraping product 6/20: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 09:44:47,163 - WARNING - Could not extract title from https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 09:44:50,165 - WARNING - Could not extract price from https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 09:44:50,165 - WARNING - Could not extract image from https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 09:44:50,177 - INFO - Scraping product 7/20: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 09:45:05,130 - WARNING - Could not extract title from https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 09:45:08,132 - WARNING - Could not extract price from https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 09:45:08,132 - WARNING - Could not extract image from https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 09:45:08,145 - INFO - Scraping product 8/20: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 09:45:23,073 - WARNING - Could not extract title from https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 09:45:26,076 - WARNING - Could not extract price from https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 09:45:26,076 - WARNING - Could not extract image from https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 09:45:26,089 - INFO - Scraping product 9/20: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 09:45:41,065 - WARNING - Could not extract title from https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 09:45:44,067 - WARNING - Could not extract price from https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 09:45:44,068 - WARNING - Could not extract image from https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 09:45:44,081 - INFO - Scraping product 10/20: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 09:45:59,171 - WARNING - Could not extract title from https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 09:46:02,173 - WARNING - Could not extract price from https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 09:46:02,173 - WARNING - Could not extract image from https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 09:46:02,186 - INFO - Scraping product 11/20: https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 09:46:17,180 - WARNING - Could not extract title from https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 09:46:20,183 - WARNING - Could not extract price from https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 09:46:20,183 - WARNING - Could not extract image from https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 09:46:20,195 - INFO - Scraping product 12/20: https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 09:46:37,143 - WARNING - Could not extract title from https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 09:46:40,145 - WARNING - Could not extract price from https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 09:46:40,145 - WARNING - Could not extract image from https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 09:46:40,157 - INFO - Scraping product 13/20: https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 09:46:55,735 - WARNING - Could not extract title from https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 09:46:58,737 - WARNING - Could not extract price from https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 09:46:58,763 - WARNING - Could not extract image from https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 09:46:58,775 - INFO - Scraping product 14/20: https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 09:47:13,993 - WARNING - Could not extract title from https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 09:47:16,995 - WARNING - Could not extract price from https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 09:47:16,995 - WARNING - Could not extract image from https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 09:47:17,009 - INFO - Scraping product 15/20: https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 09:47:31,641 - WARNING - Could not extract title from https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 09:47:34,644 - WARNING - Could not extract price from https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 09:47:34,644 - WARNING - Could not extract image from https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 09:47:34,656 - INFO - Scraping product 16/20: https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 09:47:50,086 - WARNING - Could not extract title from https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 09:47:53,088 - WARNING - Could not extract price from https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 09:47:53,089 - WARNING - Could not extract image from https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 09:47:53,101 - INFO - Scraping product 17/20: https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 09:48:08,318 - WARNING - Could not extract title from https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 09:48:11,320 - WARNING - Could not extract price from https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 09:48:11,321 - WARNING - Could not extract image from https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 09:48:11,333 - INFO - Scraping product 18/20: https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 09:48:26,800 - WARNING - Could not extract title from https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 09:48:29,802 - WARNING - Could not extract price from https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 09:48:29,802 - WARNING - Could not extract image from https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 09:48:29,815 - INFO - Scraping product 19/20: https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 09:48:44,839 - WARNING - Could not extract title from https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 09:48:47,842 - WARNING - Could not extract price from https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 09:48:47,842 - WARNING - Could not extract image from https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 09:48:47,865 - INFO - Scraping product 20/20: https://www.tentree.com/products/reynard-hoodie-crimson
+2026-02-07 09:49:17,867 - ERROR - Timeout loading https://www.tentree.com/products/reynard-hoodie-crimson
+2026-02-07 09:49:17,867 - INFO - Scraping completed. Total products: 19
+2026-02-07 09:49:18,022 - INFO - Saved CSV: shopify_products.csv
+2026-02-07 09:49:18,023 - INFO - Saved JSON: shopify_products.json
+2026-02-07 09:59:40,666 - INFO - Opening collection page: https://www.tentree.com/collections/all
+2026-02-07 09:59:46,626 - INFO - Found 20 product URLs
+2026-02-07 09:59:46,627 - INFO - Scraping product 1/20: https://www.tentree.com/products/e-gift-code
+2026-02-07 10:00:30,480 - WARNING - Could not extract title from https://www.tentree.com/products/e-gift-code
+2026-02-07 10:00:33,484 - WARNING - Could not extract price from https://www.tentree.com/products/e-gift-code
+2026-02-07 10:00:33,484 - WARNING - Could not extract image from https://www.tentree.com/products/e-gift-code
+2026-02-07 10:00:33,497 - INFO - Scraping product 2/20: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 10:01:14,885 - ERROR - Timeout loading https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 10:01:14,886 - INFO - Scraping product 3/20: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 10:01:57,027 - ERROR - Timeout loading https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 10:01:57,027 - INFO - Scraping product 4/20: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 10:02:39,077 - ERROR - Timeout loading https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 10:02:39,078 - INFO - Scraping product 5/20: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 10:03:20,443 - ERROR - Timeout loading https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 10:03:20,443 - INFO - Scraping product 6/20: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 10:04:02,343 - ERROR - Timeout loading https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 10:04:02,343 - INFO - Scraping product 7/20: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 10:04:44,327 - ERROR - Timeout loading https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 10:04:44,327 - INFO - Scraping product 8/20: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 10:05:26,226 - ERROR - Timeout loading https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 10:05:26,226 - INFO - Scraping product 9/20: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 10:06:08,240 - ERROR - Timeout loading https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 10:06:08,242 - INFO - Scraping product 10/20: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 10:06:50,138 - ERROR - Timeout loading https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 10:06:50,139 - INFO - Scraping product 11/20: https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 10:07:32,149 - ERROR - Timeout loading https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 10:07:32,149 - INFO - Scraping product 12/20: https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 10:08:14,073 - ERROR - Timeout loading https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 10:08:14,074 - INFO - Scraping product 13/20: https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 10:46:18,521 - INFO - Opening collection page: https://www.tentree.com/collections/all
+2026-02-07 10:46:25,140 - INFO - Found 20 product URLs
+2026-02-07 10:46:25,140 - INFO - Scraping product 1/20: https://www.tentree.com/products/e-gift-code
+2026-02-07 10:46:27,339 - WARNING - Image not found: https://www.tentree.com/products/e-gift-code
+2026-02-07 10:46:27,353 - INFO - Scraping product 2/20: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 10:46:29,085 - WARNING - Image not found: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 10:46:29,097 - INFO - Scraping product 3/20: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 10:46:31,339 - WARNING - Image not found: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 10:46:31,351 - INFO - Scraping product 4/20: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 10:46:33,570 - WARNING - Image not found: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 10:46:33,594 - INFO - Scraping product 5/20: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 10:46:35,922 - WARNING - Image not found: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 10:46:35,928 - INFO - Scraping product 6/20: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 10:46:38,079 - WARNING - Image not found: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 10:46:38,090 - INFO - Scraping product 7/20: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 10:46:40,073 - WARNING - Image not found: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 10:46:40,106 - INFO - Scraping product 8/20: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 10:46:41,939 - WARNING - Image not found: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 10:46:41,970 - INFO - Scraping product 9/20: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 10:46:43,968 - WARNING - Image not found: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 10:46:43,998 - INFO - Scraping product 10/20: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 10:46:46,145 - WARNING - Image not found: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 10:46:46,180 - INFO - Scraping product 11/20: https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 10:46:48,542 - WARNING - Image not found: https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 10:46:48,565 - INFO - Scraping product 12/20: https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 10:46:50,761 - WARNING - Image not found: https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 10:46:50,807 - INFO - Scraping product 13/20: https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 10:46:52,779 - WARNING - Image not found: https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 10:46:52,818 - INFO - Scraping product 14/20: https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 10:46:54,646 - WARNING - Image not found: https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 10:46:54,697 - INFO - Scraping product 15/20: https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 10:46:56,773 - WARNING - Image not found: https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 10:46:56,803 - INFO - Scraping product 16/20: https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 10:46:59,110 - WARNING - Image not found: https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 10:46:59,132 - INFO - Scraping product 17/20: https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 10:47:01,218 - WARNING - Image not found: https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 10:47:01,251 - INFO - Scraping product 18/20: https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 10:47:03,483 - WARNING - Image not found: https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 10:47:03,531 - INFO - Scraping product 19/20: https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 10:47:05,613 - WARNING - Image not found: https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 10:47:05,644 - INFO - Scraping product 20/20: https://www.tentree.com/products/reynard-hoodie-crimson
+2026-02-07 10:47:07,504 - WARNING - Image not found: https://www.tentree.com/products/reynard-hoodie-crimson
+2026-02-07 10:47:07,517 - INFO - Scraping completed. Total products: 20
+2026-02-07 10:47:07,678 - INFO - Saved CSV: shopify_products.csv
+2026-02-07 10:47:07,679 - INFO - Saved JSON: shopify_products.json
+2026-02-07 11:10:51,085 - INFO - Opening collection page: https://www.tentree.com/collections/all
+2026-02-07 11:10:57,572 - INFO - Found 20 product URLs
+2026-02-07 11:10:57,572 - INFO - Scraping product 1/20: https://www.tentree.com/products/e-gift-code
+2026-02-07 11:10:59,523 - WARNING - Image not found: https://www.tentree.com/products/e-gift-code
+2026-02-07 11:10:59,537 - INFO - Scraping product 2/20: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 11:11:01,398 - WARNING - Image not found: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 11:11:01,422 - INFO - Scraping product 3/20: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 11:11:03,963 - WARNING - Image not found: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 11:11:03,985 - INFO - Scraping product 4/20: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 11:11:05,960 - WARNING - Image not found: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 11:11:05,968 - INFO - Scraping product 5/20: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 11:11:08,226 - WARNING - Image not found: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 11:11:08,266 - INFO - Scraping product 6/20: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:11:10,462 - WARNING - Image not found: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:11:10,493 - INFO - Scraping product 7/20: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:11:12,597 - WARNING - Image not found: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:11:12,608 - INFO - Scraping product 8/20: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:11:14,579 - WARNING - Image not found: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:11:14,617 - INFO - Scraping product 9/20: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:11:16,779 - WARNING - Image not found: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:11:16,791 - INFO - Scraping product 10/20: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 11:11:18,609 - WARNING - Image not found: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 11:11:18,626 - INFO - Scraping product 11/20: https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 11:11:20,745 - WARNING - Image not found: https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 11:11:20,775 - INFO - Scraping product 12/20: https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:11:22,611 - WARNING - Image not found: https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:11:22,650 - INFO - Scraping product 13/20: https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:11:24,424 - WARNING - Image not found: https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:11:24,469 - INFO - Scraping product 14/20: https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 11:11:26,426 - WARNING - Image not found: https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 11:11:26,460 - INFO - Scraping product 15/20: https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 11:11:28,548 - WARNING - Image not found: https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 11:11:28,560 - INFO - Scraping product 16/20: https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:11:30,451 - WARNING - Image not found: https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:11:30,462 - INFO - Scraping product 17/20: https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:11:32,682 - WARNING - Image not found: https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:11:32,693 - INFO - Scraping product 18/20: https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:11:34,760 - WARNING - Image not found: https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:11:34,780 - INFO - Scraping product 19/20: https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:11:36,909 - WARNING - Image not found: https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:11:36,934 - INFO - Scraping product 20/20: https://www.tentree.com/products/reynard-hoodie-crimson
+2026-02-07 11:11:39,000 - WARNING - Image not found: https://www.tentree.com/products/reynard-hoodie-crimson
+2026-02-07 11:11:39,037 - INFO - Scraping completed. Total products: 20
+2026-02-07 11:11:39,189 - INFO - Saved CSV: shopify_products.csv
+2026-02-07 11:11:39,190 - INFO - Saved JSON: shopify_products.json
+2026-02-07 11:15:30,801 - INFO - Opening collection page: https://www.tentree.com/collections/all
+2026-02-07 11:15:37,299 - INFO - Found 20 product URLs
+2026-02-07 11:15:37,299 - INFO - Scraping product 1/20: https://www.tentree.com/products/e-gift-code
+2026-02-07 11:15:39,803 - WARNING - Image not found: https://www.tentree.com/products/e-gift-code
+2026-02-07 11:15:39,816 - INFO - Scraping product 2/20: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 11:15:41,617 - WARNING - Image not found: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 11:15:41,655 - INFO - Scraping product 3/20: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 11:15:43,864 - WARNING - Image not found: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 11:15:43,877 - INFO - Scraping product 4/20: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 11:15:45,736 - WARNING - Image not found: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 11:15:45,764 - INFO - Scraping product 5/20: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 11:15:47,874 - WARNING - Image not found: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 11:15:47,881 - INFO - Scraping product 6/20: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:15:50,255 - WARNING - Image not found: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:15:50,289 - INFO - Scraping product 7/20: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:15:52,362 - WARNING - Image not found: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:15:52,375 - INFO - Scraping product 8/20: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:15:54,162 - WARNING - Image not found: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:15:54,201 - INFO - Scraping product 9/20: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:15:56,348 - WARNING - Image not found: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:15:56,396 - INFO - Scraping product 10/20: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 11:15:58,226 - WARNING - Image not found: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 11:15:58,242 - INFO - Scraping product 11/20: https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 11:16:00,282 - WARNING - Image not found: https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 11:16:00,328 - INFO - Scraping product 12/20: https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:16:02,335 - WARNING - Image not found: https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:16:02,364 - INFO - Scraping product 13/20: https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:16:04,546 - WARNING - Image not found: https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:16:04,556 - INFO - Scraping product 14/20: https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 11:16:06,549 - WARNING - Image not found: https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 11:16:06,561 - INFO - Scraping product 15/20: https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 11:16:08,558 - WARNING - Image not found: https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 11:16:08,568 - INFO - Scraping product 16/20: https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:16:11,006 - WARNING - Image not found: https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:16:11,018 - INFO - Scraping product 17/20: https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:16:13,056 - WARNING - Image not found: https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:16:13,068 - INFO - Scraping product 18/20: https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:16:15,384 - WARNING - Image not found: https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:16:15,395 - INFO - Scraping product 19/20: https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:16:17,412 - WARNING - Image not found: https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:16:17,422 - INFO - Scraping product 20/20: https://www.tentree.com/products/reynard-hoodie-crimson
+2026-02-07 11:16:19,941 - WARNING - Image not found: https://www.tentree.com/products/reynard-hoodie-crimson
+2026-02-07 11:16:19,952 - INFO - Scraping completed. Total products: 20
+2026-02-07 11:16:20,120 - INFO - Saved CSV: shopify_products.csv
+2026-02-07 11:16:20,120 - INFO - Saved JSON: shopify_products.json
+2026-02-07 11:19:45,218 - INFO - Opening collection page: https://www.tentree.com/collections/all
+2026-02-07 11:19:51,500 - INFO - Found 20 product URLs
+2026-02-07 11:19:51,500 - INFO - Scraping product 1/20: https://www.tentree.com/products/e-gift-code
+2026-02-07 11:19:54,025 - WARNING - Image not found: https://www.tentree.com/products/e-gift-code
+2026-02-07 11:19:54,037 - INFO - Scraping product 2/20: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 11:19:55,927 - WARNING - Image not found: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 11:19:55,959 - INFO - Scraping product 3/20: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 11:19:58,552 - WARNING - Image not found: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 11:19:58,564 - INFO - Scraping product 4/20: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 11:20:00,447 - WARNING - Image not found: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 11:20:00,460 - INFO - Scraping product 5/20: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 11:20:02,661 - WARNING - Image not found: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 11:20:02,668 - INFO - Scraping product 6/20: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:20:04,531 - WARNING - Image not found: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:20:04,609 - INFO - Scraping product 7/20: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:20:07,655 - WARNING - Image not found: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:20:07,677 - INFO - Scraping product 8/20: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:20:10,351 - WARNING - Image not found: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:20:10,380 - INFO - Scraping product 9/20: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:20:13,423 - WARNING - Image not found: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:20:13,469 - INFO - Scraping product 10/20: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 11:20:16,276 - WARNING - Image not found: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 11:20:16,315 - INFO - Scraping product 11/20: https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 11:20:18,606 - WARNING - Image not found: https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 11:20:18,613 - INFO - Scraping product 12/20: https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:20:21,236 - WARNING - Image not found: https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:20:21,250 - INFO - Scraping product 13/20: https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:20:23,600 - WARNING - Image not found: https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:20:23,608 - INFO - Scraping product 14/20: https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 11:20:26,194 - WARNING - Image not found: https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 11:20:26,280 - INFO - Scraping product 15/20: https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 11:20:28,666 - WARNING - Image not found: https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 11:20:28,672 - INFO - Scraping product 16/20: https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:20:31,199 - WARNING - Image not found: https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:20:31,236 - INFO - Scraping product 17/20: https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:20:34,168 - WARNING - Image not found: https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:20:34,184 - INFO - Scraping product 18/20: https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:20:36,975 - WARNING - Image not found: https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:20:36,989 - INFO - Scraping product 19/20: https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:20:40,033 - WARNING - Image not found: https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:20:40,048 - INFO - Scraping product 20/20: https://www.tentree.com/products/reynard-hoodie-crimson
+2026-02-07 11:20:43,005 - WARNING - Image not found: https://www.tentree.com/products/reynard-hoodie-crimson
+2026-02-07 11:20:43,041 - INFO - Scraping completed. Total products: 20
+2026-02-07 11:20:43,245 - INFO - Saved CSV: shopify_products.csv
+2026-02-07 11:20:43,246 - INFO - Saved JSON: shopify_products.json
+2026-02-07 11:26:26,586 - INFO - Opening collection page: https://www.tentree.com/collections/all
+2026-02-07 11:26:33,012 - INFO - Found 20 product URLs
+2026-02-07 11:26:33,013 - INFO - Scraping product 1/20: https://www.tentree.com/products/e-gift-code
+2026-02-07 11:26:34,959 - WARNING - Image not found: https://www.tentree.com/products/e-gift-code
+2026-02-07 11:26:34,972 - INFO - Scraping product 2/20: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 11:26:36,817 - WARNING - Image not found: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 11:26:36,830 - INFO - Scraping product 3/20: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 11:26:39,398 - WARNING - Image not found: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 11:26:39,409 - INFO - Scraping product 4/20: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 11:26:41,264 - WARNING - Image not found: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 11:26:41,281 - INFO - Scraping product 5/20: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 11:26:43,334 - WARNING - Image not found: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 11:26:43,371 - INFO - Scraping product 6/20: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:26:45,508 - WARNING - Image not found: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:26:45,542 - INFO - Scraping product 7/20: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:26:47,675 - WARNING - Image not found: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:26:47,686 - INFO - Scraping product 8/20: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:26:49,924 - WARNING - Image not found: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:26:49,952 - INFO - Scraping product 9/20: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:26:51,746 - WARNING - Image not found: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:26:51,773 - INFO - Scraping product 10/20: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 11:26:53,619 - WARNING - Image not found: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 11:26:53,636 - INFO - Scraping product 11/20: https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 11:26:55,718 - WARNING - Image not found: https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 11:26:55,734 - INFO - Scraping product 12/20: https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:26:57,666 - WARNING - Image not found: https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:26:57,677 - INFO - Scraping product 13/20: https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:26:59,886 - WARNING - Image not found: https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:26:59,899 - INFO - Scraping product 14/20: https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 11:27:01,771 - WARNING - Image not found: https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 11:27:01,801 - INFO - Scraping product 15/20: https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 11:27:03,976 - WARNING - Image not found: https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 11:27:04,024 - INFO - Scraping product 16/20: https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:27:06,496 - WARNING - Image not found: https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:27:06,546 - INFO - Scraping product 17/20: https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:27:08,768 - WARNING - Image not found: https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:27:08,799 - INFO - Scraping product 18/20: https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:27:11,429 - WARNING - Image not found: https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:27:11,442 - INFO - Scraping product 19/20: https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:27:13,488 - WARNING - Image not found: https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:27:13,523 - INFO - Scraping product 20/20: https://www.tentree.com/products/reynard-hoodie-crimson
+2026-02-07 11:27:15,982 - WARNING - Image not found: https://www.tentree.com/products/reynard-hoodie-crimson
+2026-02-07 11:27:15,994 - INFO - Scraping completed. Total products: 20
+2026-02-07 11:27:16,204 - INFO - Saved CSV: shopify_products.csv
+2026-02-07 11:27:16,205 - INFO - Saved JSON: shopify_products.json
+2026-02-07 11:32:02,119 - INFO - Opening collection page: https://www.tentree.com/collections/all
+2026-02-07 11:32:07,947 - INFO - Found 10 product URLs
+2026-02-07 11:32:07,947 - INFO - Scraping product 1/10: https://www.tentree.com/products/e-gift-code
+2026-02-07 11:32:09,658 - INFO - Scraping product 2/10: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 11:32:11,926 - INFO - Scraping product 3/10: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 11:32:14,160 - INFO - Scraping product 4/10: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 11:32:16,483 - INFO - Scraping product 5/10: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 11:32:18,677 - INFO - Scraping product 6/10: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:32:20,934 - INFO - Scraping product 7/10: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:32:22,973 - INFO - Scraping product 8/10: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:32:25,580 - INFO - Scraping product 9/10: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:32:27,632 - INFO - Scraping product 10/10: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 11:32:30,254 - INFO - Scraping completed. Total products: 10
+2026-02-07 11:32:30,419 - INFO - Saved CSV: shopify_products.csv
+2026-02-07 11:32:30,420 - INFO - Saved JSON: shopify_products.json
+2026-02-07 11:52:35,491 - INFO - Opening collection page: https://www.tentree.com/collections/all
+2026-02-07 11:52:40,785 - INFO - Found 20 product URLs
+2026-02-07 11:52:40,785 - INFO - Scraping product 1/20: https://www.tentree.com/products/e-gift-code
+2026-02-07 11:52:42,553 - INFO - Scraping product 2/20: https://www.tentree.com/products/reynolds-short-deep-olive
+2026-02-07 11:52:44,496 - INFO - Scraping product 3/20: https://www.tentree.com/collections/mens-hemp-stretch-chino-short/products/reynolds-short-deep-olive
+2026-02-07 11:52:46,121 - INFO - Scraping product 4/20: https://www.tentree.com/products/reynard-crew-kona
+2026-02-07 11:52:47,789 - INFO - Scraping product 5/20: https://www.tentree.com/collections/treefleece-classic-crew/products/reynard-crew-kona
+2026-02-07 11:52:49,281 - INFO - Scraping product 6/20: https://www.tentree.com/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:52:51,416 - INFO - Scraping product 7/20: https://www.tentree.com/collections/tentree-logo-cork-brim-altitude-hat/products/logo-cork-brim-altitude-hat-khaki
+2026-02-07 11:52:52,977 - INFO - Scraping product 8/20: https://www.tentree.com/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:52:54,883 - INFO - Scraping product 9/20: https://www.tentree.com/collections/womens-hemp-stretch-instow-short/products/hemp-stretch-instow-short-khaki
+2026-02-07 11:52:56,366 - INFO - Scraping product 10/20: https://www.tentree.com/products/walden-skirt-jasper
+2026-02-07 11:52:58,033 - INFO - Scraping product 11/20: https://www.tentree.com/collections/womens-knit-rib-skirt/products/walden-skirt-jasper
+2026-02-07 11:52:59,767 - INFO - Scraping product 12/20: https://www.tentree.com/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:53:01,473 - INFO - Scraping product 13/20: https://www.tentree.com/collections/womens-arden-dress-meteorite-black/products/arden-dress-meteorite-black-daisy
+2026-02-07 11:53:03,043 - INFO - Scraping product 14/20: https://www.tentree.com/products/hopewell-dress-jasper
+2026-02-07 11:53:04,887 - INFO - Scraping product 15/20: https://www.tentree.com/collections/womens-hemp-tiered-cami-dress-silver-cloud-grey/products/hopewell-dress-jasper
+2026-02-07 11:53:06,446 - INFO - Scraping product 16/20: https://www.tentree.com/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:53:08,142 - INFO - Scraping product 17/20: https://www.tentree.com/collections/mens-hemp-button-front-shortsleeve-shirt/products/dundas-shirt-agave-green-undyed
+2026-02-07 11:53:09,836 - INFO - Scraping product 18/20: https://www.tentree.com/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:53:11,739 - INFO - Scraping product 19/20: https://www.tentree.com/collections/mens-rain-jacket/products/nimbus-rain-jacket-sequoia
+2026-02-07 11:53:13,313 - INFO - Scraping product 20/20: https://www.tentree.com/products/reynard-hoodie-crimson
+2026-02-07 11:53:15,481 - INFO - Scraping completed. Total products: 20
+2026-02-07 11:53:15,564 - INFO - Saved CSV: d:\Git\New Projects2026\Upwork\01_active\shopify-scraper\output\shopify_products.csv
+2026-02-07 11:53:15,573 - INFO - Saved JSON: d:\Git\New Projects2026\Upwork\01_active\shopify-scraper\output\shopify_products.json
